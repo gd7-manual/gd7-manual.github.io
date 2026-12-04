@@ -1,0 +1,32 @@
+title: GD7 Dash Manual
+description: Setup and user manual for the GD7 digital dash
+remote_theme: just-the-docs/just-the-docs@v0.10.1
+plugins:
+  - jekyll-remote-theme
+  - jekyll-seo-tag
+
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+back_to_top_text: "Back to top"
+
+aux_links: {}
+footer_content: "GD7 Dash manual."
+
+callouts:
+  note:
+    title: Note
+    color: blue
+  important:
+    title: Important
+    color: purple
+  warning:
+    title: Warning
+    color: red
+  tip:
+    title: Tip
+    color: green
+  todo:
+    title: To be written
+    color: yellow

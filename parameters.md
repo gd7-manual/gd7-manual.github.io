@@ -45,6 +45,11 @@ Choose your ECU under *Inputs/Outputs → CAN → ECU CAN → Protocol*:
 - **Haltech**
 - **MaxxECU**
 - **Link Generic Dash**
+- **Megasquirt MS3**
+- **Emtron**
+- **ECUMaster EMU Black**
+
+Your ECU also has to be set to send the data: see [ECU Protocols](protocols/ecu-protocols.html).
 
 Selecting a protocol sets every built-in parameter that the ECU sends to **ECU CAN**, and turns off the ECU CAN parameters it doesn't send. Parameters on analog, NTC, digital or IMU sources aren't changed.
 

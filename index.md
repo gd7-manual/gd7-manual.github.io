@@ -7,7 +7,9 @@ nav_order: 1
 # GD7 Dash
 {: .fs-9 }
 
-A configurable 7" digital dash for race, drift and road cars. It reads your ECU, PDM and its own inputs, and shows them on pages you lay out yourself.
+{: .caution }
+This has been designed and built by a hobbyist, not a professional. The unit is intended for off-road use and testing. It's recommended that no critical/safety functions are switched by this unit, and be sure to check all CAN output to ensure it does not interfere with vehicle systems.
+
 {: .fs-6 .fw-300 }
 
 [Get started](getting-started.html){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
@@ -15,14 +17,30 @@ A configurable 7" digital dash for race, drift and road cars. It reads your ECU,
 
 ---
 
-## What it does
-
-- **Reads your ECU over CAN.** Built-in protocols for Haltech, MaxxECU and Link (Generic Dash), plus custom CAN signals for anything else.
-- **Has its own inputs.** 4 analog inputs (linear sensors or NTC thermistors), 4 digital inputs (switches or frequency), 4 digital outputs and a built-in accelerometer for G-force.
-- **Shows PDM status.** Channel states and currents from Haltech, Link, MoTeC, ECUMaster and other PDMs.
-- **Lets you build your own pages.** Grid layouts, a central arc gauge layout and graph pages, with numbers, bars, arcs and PDM widgets.
-- **Warns you.** Caution and warning levels on every parameter, a shift-light LED bar, and warning popups that can take over the full screen.
-- **Updates over Wi-Fi.** Firmware updates and configuration backups from your phone's browser, with no laptop needed.
+## Features
+- **Easy use and configuration**
+    - Every setting can be changed while seated using a large dial
+- **CAN** 
+    - Built-in protocols for several ECU's and PDM's plus custom CAN signals
+    - Configurable CAN output
+- **Inputs + Outputs**  
+    - 4 Analog inputs, 0-5v
+    - 4 Digital inputs (switches or frequency), two with configurable pull-up resistors 
+    - 4 Low-side, low current digital outputs 
+    - Built-in accelerometer for G-force
+- **Data**
+    - 33 Built-in parameters plus 8 custom slots
+    - 24 Status bits plus 4 custom slots
+- **PDM status** 
+    - Channel states and currents from a range of PDMs
+- **Customizable pages** 
+    - Fully configurable Grid layouts plus semi-fixed layouts
+- **Warnings** 
+    - Caution and warning levels for every parameter
+    - LED bar that can be mapped to any parameter
+    - Customizable Warning popups
+- **Updates over Wi-Fi** 
+    - Firmware updates and configuration backups from a phone or laptop
 
 ## Using this manual
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="900" height="500" fill="#ffffff"/>
+
+  <style>
+    .n { font-size: 15px; font-weight: 700; text-anchor: middle; fill: #fff; }
+    .s { font-size: 10px; text-anchor: middle; fill: #fff; }
+    .nc .n, .nc .s { fill: #999; }
+  </style>
+
+  <!-- connector scaled 1.4x and centred to fill the canvas -->
+  <g transform="translate(16 -102.8) scale(1.4)">
+    <!-- housing -->
+    <rect x="270" y="76" width="80" height="24" rx="3" fill="#2b2b2b"/>
+    <text x="310" y="93" font-size="14" fill="#fff" text-anchor="middle">LATCH</text>
+    <rect x="70" y="100" width="480" height="320" rx="22" fill="#2b2b2b"/>
+    <rect x="82" y="112" width="456" height="296" rx="14" fill="#3a3a3a"/>
+
+    <!-- row 1: pins 1-7 -->
+    <g><circle cx="118" cy="150" r="27" fill="#2f74c0"/><text class="n" x="118" y="148">1</text><text class="s" x="118" y="162">DIN1</text></g>
+    <g><circle cx="182" cy="150" r="27" fill="#2f74c0"/><text class="n" x="182" y="148">2</text><text class="s" x="182" y="162">DIN2</text></g>
+    <g><circle cx="246" cy="150" r="27" fill="#2f74c0"/><text class="n" x="246" y="148">3</text><text class="s" x="246" y="162">DIN3</text></g>
+    <g><circle cx="310" cy="150" r="27" fill="#2f74c0"/><text class="n" x="310" y="148">4</text><text class="s" x="310" y="162">DIN4</text></g>
+    <g><circle cx="374" cy="150" r="27" fill="#16918f"/><text class="n" x="374" y="148">5</text><text class="s" x="374" y="162">ENC_A</text></g>
+    <g><circle cx="438" cy="150" r="27" fill="#16918f"/><text class="n" x="438" y="148">6</text><text class="s" x="438" y="162">ENC_B</text></g>
+    <g class="nc"><circle cx="502" cy="150" r="27" fill="#3a3a3a" stroke="#777" stroke-width="2" stroke-dasharray="4 3"/><text class="n" x="502" y="148">7</text><text class="s" x="502" y="162">NC</text></g>
+
+    <!-- row 2: pins 8-13 (offset half pitch) -->
+    <g><circle cx="150" cy="220" r="27" fill="#111" stroke="#bbb" stroke-width="1.5"/><text class="n" x="150" y="218">8</text><text class="s" x="150" y="232">PWR_GND</text></g>
+    <g><circle cx="214" cy="220" r="27" fill="#111" stroke="#bbb" stroke-width="1.5"/><text class="n" x="214" y="218">9</text><text class="s" x="214" y="232">PWR_GND</text></g>
+    <g><circle cx="278" cy="220" r="27" fill="#16918f"/><text class="n" x="278" y="218">10</text><text class="s" x="278" y="232">ENC_SW</text></g>
+    <g><circle cx="342" cy="220" r="27" fill="#16918f"/><text class="n" x="342" y="218">11</text><text class="s" x="342" y="232">ENC_GND</text></g>
+    <g><circle cx="406" cy="220" r="27" fill="#c98a00"/><text class="n" x="406" y="218">12</text><text class="s" x="406" y="232">5V_OUT</text></g>
+    <g><circle cx="470" cy="220" r="27" fill="#666"/><text class="n" x="470" y="218">13</text><text class="s" x="470" y="232">GND_OUT</text></g>
+
+    <!-- row 3: pins 14-19 (offset half pitch) -->
+    <g><circle cx="150" cy="290" r="27" fill="#d9822b"/><text class="n" x="150" y="288">14</text><text class="s" x="150" y="302">DO1</text></g>
+    <g><circle cx="214" cy="290" r="27" fill="#d9822b"/><text class="n" x="214" y="288">15</text><text class="s" x="214" y="302">DO2</text></g>
+    <g><circle cx="278" cy="290" r="27" fill="#3b9a4a"/><text class="n" x="278" y="288">16</text><text class="s" x="278" y="302">AIN1</text></g>
+    <g><circle cx="342" cy="290" r="27" fill="#3b9a4a"/><text class="n" x="342" y="288">17</text><text class="s" x="342" y="302">AIN2</text></g>
+    <g><circle cx="406" cy="290" r="27" fill="#3b9a4a"/><text class="n" x="406" y="288">18</text><text class="s" x="406" y="302">AIN3</text></g>
+    <g><circle cx="470" cy="290" r="27" fill="#3b9a4a"/><text class="n" x="470" y="288">19</text><text class="s" x="470" y="302">AIN4</text></g>
+
+    <!-- row 4: pins 20-26 -->
+    <g><circle cx="118" cy="360" r="27" fill="#d9822b"/><text class="n" x="118" y="358">20</text><text class="s" x="118" y="372">DO3</text></g>
+    <g><circle cx="182" cy="360" r="27" fill="#d9822b"/><text class="n" x="182" y="358">21</text><text class="s" x="182" y="372">DO4</text></g>
+    <g><circle cx="246" cy="360" r="27" fill="#d0392f"/><text class="n" x="246" y="358">22</text><text class="s" x="246" y="372">+12V</text></g>
+    <g><circle cx="310" cy="360" r="27" fill="#111" stroke="#bbb" stroke-width="1.5"/><text class="n" x="310" y="358">23</text><text class="s" x="310" y="372">GND</text></g>
+    <g><circle cx="374" cy="360" r="27" fill="#7a55b0"/><text class="n" x="374" y="358">24</text><text class="s" x="374" y="372">CANH</text></g>
+    <g><circle cx="438" cy="360" r="27" fill="#7a55b0"/><text class="n" x="438" y="358">25</text><text class="s" x="438" y="372">CANL</text></g>
+    <g class="nc"><circle cx="502" cy="360" r="27" fill="#3a3a3a" stroke="#777" stroke-width="2" stroke-dasharray="4 3"/><text class="n" x="502" y="358">26</text><text class="s" x="502" y="372">NC</text></g>
+  </g>
+</svg>

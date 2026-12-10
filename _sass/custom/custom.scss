@@ -1,0 +1,18 @@
+// Inline coloured dots matching the connector key: <span class="dot can"></span>
+.dot {
+  display: inline-block;
+  width: 0.8em;
+  height: 0.8em;
+  border-radius: 50%;
+  vertical-align: -0.05em;
+  margin-right: 0.3em;
+  &.pwr  { background: #d0392f; }
+  &.gnd  { background: #111; box-shadow: 0 0 0 1px #bbb; }
+  &.v5   { background: #c98a00; }
+  &.sgnd { background: #666; }
+  &.can  { background: #7a55b0; }
+  &.dout { background: #d9822b; }
+  &.din  { background: #2f74c0; }
+  &.ain  { background: #3b9a4a; }
+  &.enc  { background: #16918f; }
+}

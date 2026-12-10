@@ -5,7 +5,19 @@ plugins:
   - jekyll-remote-theme
   - jekyll-seo-tag
 
-color_scheme: dark
+# GitHub Pages adds this implicitly; plain Jekyll needs it spelled out
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# Theme's Sass predates Dart Sass 2 deprecations; silence them for local builds (GitHub ignores this)
+sass:
+  quiet_deps: true
+  silence_deprecations: [import, global-builtin, color-functions]
+
+color_scheme: light
 search_enabled: true
 heading_anchors: true
 back_to_top: true
@@ -29,4 +41,7 @@ callouts:
     color: green
   todo:
     title: To be written
+    color: blue
+  caution:
+    title: Caution
     color: yellow

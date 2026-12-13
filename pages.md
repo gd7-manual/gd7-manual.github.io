@@ -1,6 +1,6 @@
 ---
 title: Pages and widgets
-nav_order: 6
+nav_order: 4.3
 ---
 
 # Pages and widgets

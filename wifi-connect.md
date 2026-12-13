@@ -1,6 +1,6 @@
 ---
 title: Wi-Fi Connect
-nav_order: 5
+#nav_order: 5
 ---
 
 # Wi-Fi Connect: updates and backups

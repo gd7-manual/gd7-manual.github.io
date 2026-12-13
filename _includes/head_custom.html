@@ -1,2 +1,19 @@
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="{{ '/assets/css/just-the-docs-dark.css' | relative_url }}" media="(prefers-color-scheme: dark)">
+<script>
+  /* Open .img-side screenshots in an overlay; click or Esc closes. No // comments: the theme strips newlines */
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('.img-side > a');
+    if (!link) return;
+    e.preventDefault();
+    var overlay = document.createElement('div');
+    overlay.className = 'img-overlay';
+    overlay.innerHTML = '<img alt="">';
+    overlay.firstChild.src = link.href;
+    function close() { overlay.remove(); document.removeEventListener('keydown', onKey); }
+    function onKey(k) { if (k.key === 'Escape') close(); }
+    overlay.addEventListener('click', close);
+    document.addEventListener('keydown', onKey);
+    document.body.appendChild(overlay);
+  });
+</script>

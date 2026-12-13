@@ -6,7 +6,7 @@ nav_order: 4
 # Parameters
 {: .no_toc }
 
-A **parameter** is one value the dash can show, such as RPM, oil pressure or coolant temperature. Every gauge, warning, LED and output reads from a parameter. You choose where each one gets its data from.
+A **parameter** is one value the dash can show, such as RPM, oil pressure or coolant temperature. Every gauge, warning, LED and output reads from a parameter.
 
 1. TOC
 {:toc}
@@ -15,32 +15,33 @@ A **parameter** is one value the dash can show, such as RPM, oil pressure or coo
 
 ## Built-in and custom parameters
 
-The dash has **33 built-in parameters** and **8 custom slots**. You'll find all of them under *Data → Parameters*.
+The dash has **33 built-in parameters** and **8 custom slots**.
 
 Built-in parameters: Ambient Temp, Baro Press, Battery, Boost, Brake Press, Coolant Press, Cut, Diff Oil Temp, EMAP, Fuel Flow, Fuel Level, Fuel Press, Fuel Temp, Gear, Gear Oil Temp, IAT, Ign Angle, Inj Duty, Knock, Lambda, Lateral G, Long G, MAP, Oil Press, Oil Temp, RPM, Speed, Steering Angle, Target Boost, Target Lambda, TPS, Turbo Speed, Water Temp.
 
-Custom slots are blank until you set them up. You name them (two lines of up to 7 characters each) and choose their unit type.
+Custom slots are blank until set up. Set a name (two lines of up to 7 characters each) and choose their unit type, source, and warnings.
 
 ## Source
 
-**Source** is the first row on every parameter's page. It sets where the value comes from:
+Configured on each parameter's menu page.
+By default, they pull from the ECU CAN stream where available, and can be changed to these sources:
 
-| Source | Use it for | Available on |
+| Source | Used for | Available on |
 |---|---|---|
-| **Off** | Parameter not used. It's hidden from gauges and pickers. | All |
-| **ECU CAN** | Read from your ECU using the selected protocol. | Built-ins only |
-| **Custom CAN** | Any CAN signal you define yourself. | All |
-| **Analog Linear** | A sensor with a straight-line voltage output (pressure senders, fuel level, etc.). | All |
-| **Analog NTC** | A thermistor temperature sensor. | Temperature parameters |
-| **Digital In** | A frequency signal, such as wheel speed or a flow meter. | Speed, RPM, flow, number and percentage parameters |
-| **Math** | Calculated from other parameters. | All |
-| **Internal IMU** | The dash's own accelerometer. | Lateral G, Long G |
+| **Off**           | Not used & hidden from gauges and pickers | All |
+| **ECU CAN**       | Read from ECU using the selected protocol | Built-ins only |
+| **Custom CAN**    | Any CAN signal defined by the user | All |
+| **Analog Linear** | Sensor with a linear voltage output (pressure senders, fuel level, etc.) | All |
+| **Analog NTC**    | Thermistor temperature sensor | Temperature parameters |
+| **Digital In**    | A frequency signal, such as wheel speed or a flow meter | Speed, RPM, flow, number and percentage parameters |
+| **Math**          | Calculated from other parameters | All |
+| **Internal IMU**  | Built-in accelerometer | Lateral G, Long G |
 
 When a source needs setting up, a **Config →** row appears directly under Source.
 
 ### ECU CAN
 
-Choose your ECU under *Inputs/Outputs → CAN → ECU CAN → Protocol*:
+Choose ECU under *Inputs/Outputs → CAN → ECU CAN → Protocol*:
 
 - **Haltech**
 - **MaxxECU**
@@ -48,13 +49,14 @@ Choose your ECU under *Inputs/Outputs → CAN → ECU CAN → Protocol*:
 - **Megasquirt MS3**
 - **Emtron**
 - **ECUMaster EMU Black**
+- **+ more to come**
 
-Your ECU also has to be set to send the data: see [ECU Protocols](protocols/ecu-protocols.html).
+The ECU also has to be set up to send the data: see [ECU Protocols](protocols/ecu-protocols.html).
 
-Selecting a protocol sets every built-in parameter that the ECU sends to **ECU CAN**, and turns off the ECU CAN parameters it doesn't send. Parameters on analog, NTC, digital or IMU sources aren't changed.
+Selecting a protocol sets every built-in parameter that the ECU sends to **ECU CAN**, and turns off any parameters that were previously set to ECU CAN. Parameters on analog, NTC, digital or IMU sources aren't changed.
 
 {: .warning }
-Changing the protocol overwrites any custom parameter sources or flag settings you've made. The dash asks you to confirm first.
+Changing the protocol overwrites any custom parameter sources or flag settings you've made.
 
 The ECU CAN page also has:
 
@@ -74,12 +76,9 @@ For a signal your ECU protocol doesn't include, or a device other than the ECU. 
 | Signed | Read the value as two's complement |
 | Multiplier / Divider / Offset | Value = raw × multiplier ÷ divider + offset |
 
-{: .tip }
-The numbers are the same ones a `.dbc` file or your ECU's CAN setup screen gives you. A big-endian 16-bit value in bytes 0–1 is **Start Bit 7, Bit Length 16**.
-
 ### Analog Linear
 
-A two-point calibration: enter two voltages and the value at each, and the dash draws a straight line between them. *Analog Config →* has Channel (1–4), Volt Low / Cal Low, Volt High / Cal High, and **Extrapolate**. With Extrapolate off, readings outside your two points are held at the end values.
+Two-point calibration, enter two voltages and the value at each. *Analog Config →* has Channel (1–4), Volt Low / Cal Low, Volt High / Cal High, and **Extrapolate**. With Extrapolate off, readings outside your two points are held at the end values.
 
 Calibration values are entered in the parameter's current units.
 
@@ -88,12 +87,11 @@ Calibration values are entered in the parameter's current units.
 For thermistor temperature sensors. *Analog NTC Config →* has:
 
 - **Channel**: 1–4
-- **Sensor**: Bosch NTC (Std), Bosch 0 280 130 017, Bosch Combined, Delphi AC ECT, Delphi AC IAT, Hella 6PT 009 109 041, Motorola
+- **Sensor**: Bosch NTC (Std), Bosch 0 280 130 017, Bosch Combined, Delphi AC ECT, Delphi AC IAT, Hella 6PT 009 109 041, Motorola **+ more to be added**
 - **Pull-up**: in ohms, default 1000
 - **Resistance** and **Temperature**: live readings, so you can check against a thermometer
 
-{: .important }
-The analog inputs have no internal pull-up. Fit a **1 kΩ 1 % resistor from the input to the dash's 5 V output**, with the sensor to ground. For air temperature sensors, 2.2 kΩ reduces self-heating. If the sensor is shared with the ECU, don't fit a pull-up at the dash; enter the ECU's pull-up value instead.
+See [Connections: Analog NTC](parameters#analog-ntc) for wiring information.
 
 Entering the resistor's measured value (e.g. 992 Ω) instead of 1000 removes its tolerance error.
 
@@ -103,15 +101,21 @@ For pulse signals. The value is proportional to frequency, with 0 Hz always read
 
 *Example:* a wheel speed sensor giving 100 Hz at 50 km/h → Cal Frequency 100, Cal Value 50.
 
+See [Connections: Digital Inputs](parameters#digital-in) for wiring information.
+
 ### Math
 
 Calculates **(A op B) op C**, strictly left to right. Each of A, B and C is either another parameter or a fixed number, and each op is +, −, × or ÷. Dividing by zero gives 0. The dash refuses a formula that would depend on itself.
 
-Boost ships as **MAP − Baro Press** for ECUs that don't send boost directly.
+The calculations are done in **native units** - kpa, °C, km/h, litres, lambda, and converted to the chosen unit.
+
+**Boost** defaults as **MAP − Baro Press** for ECUs that don't send boost/MGP directly.
 
 ## Units
 
-Each parameter has a unit type (Temperature, Pressure, Speed…). Where the type has more than one option, there's a **Unit** row to pick one for just this parameter. *Data → Global Units* sets every parameter of a type at once.
+Each parameter has a unit type (Temperature, Pressure, Speed…). Where the type has more than one option, there's a **Unit** row to pick one for just this parameter. 
+
+*Data → Global Units* sets every parameter of a type at once.
 
 Changing units rescales the alert levels and gauge range to match, so a 100 °C warning becomes 212 °F.
 
@@ -123,11 +127,11 @@ Changing units rescales the alert levels and gauge range to match, so a 100 °C 
 |---|---|
 | **Caution Alert** | Value turns yellow past this level |
 | **Warning Alert** | Value turns red past this level, and can trigger a [warning popup](warnings.html) |
-| **Cold Alert** | Temperature only: value turns blue below this level |
+| **Cold Alert** | Temperature only. Value turns blue below this level |
 
-Each alert has a switch and a level. For parameters where *low* is dangerous (oil pressure, fuel pressure, coolant pressure, fuel level), caution and warning trigger when the value drops *below* the level. On custom slots you choose this with **Invert Alerts**.
+Each alert has a switch and a level. For parameters where *low* is dangerous (oil pressure, fuel pressure, coolant pressure, fuel level), caution and warning trigger when the value drops *below* the level. On custom slots this is toggled with **Invert Alerts**.
 
-Warning always takes priority over caution, and caution over cold.
+Warning always takes priority over caution, and caution takes priority over cold.
 
 ## Display range and target
 
@@ -136,15 +140,6 @@ Warning always takes priority over caution, and caution over cold.
 
 ## Peaks
 
-With **Peak Tracking** on, the dash records the highest value since the last reset, whether or not the parameter is on screen. **Reset Peak** clears this parameter's peak; *Reset All Peaks* on the main menu clears all of them. Peaks also clear at power-up.
+With **Peak Tracking** on, the dash records the highest value since the last reset, whether or not the parameter is on screen. **Reset Peak** clears this parameter's peak.
 
-## When data stops
-
-If a parameter's source stops sending for longer than the no-data timeout:
-
-- numbers show `--`
-- bars and arcs go empty
-- colours return to normal
-- warnings, LEDs and flags ignore the parameter until data returns
-
-This stops a dead sensor or unplugged CAN bus from showing a frozen, healthy-looking value.
+*Reset All Peaks* on the main menu clears all of them. Peaks also clear at power-up.

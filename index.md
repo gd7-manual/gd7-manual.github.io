@@ -8,7 +8,7 @@ nav_order: 1
 {: .fs-9 }
 
 {: .caution }
-This has been designed and built by a hobbyist, not a professional. The unit is intended for off-road use and testing. It's recommended that no critical/safety functions are switched by this unit, and be sure to check all CAN output to ensure it does not interfere with vehicle systems.
+This has been designed and built as a hobby, not by a professional. The unit is intended for off-road use and testing. It's recommended that no critical/safety functions are switched by this unit, and be sure to check all CAN output to ensure it does not interfere with vehicle systems.
 
 {: .fs-6 .fw-300 }
 
@@ -17,7 +17,11 @@ This has been designed and built by a hobbyist, not a professional. The unit is 
 
 ---
 
+![Dash pic](/assets/images/dash_photo_1.jpg)
+
 ## Features
+- **7-inch non-reflective display**
+- **9 configurable LED's**
 - **Easy use and configuration**
     - Every setting can be changed while seated using a large dial
 - **CAN** 

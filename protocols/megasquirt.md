@@ -14,7 +14,7 @@ nav_order: 4
 In TunerStudio, under **CAN-bus/Testmodes → CAN Realtime Data Broadcasting**, turn broadcasting on, set the base ID and enable the groups in the tables below. You only need the groups for the parameters you use.
 
 {: .note }
-The MS3 default bit rate is 500k; the dash defaults to 1M. Set both the same.
+The MS3 default bit rate is 500k, the dash defaults to 1M.
 
 ---
 

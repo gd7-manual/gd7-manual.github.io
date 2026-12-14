@@ -12,7 +12,8 @@ This has been designed and built as a hobby, not by a professional. The unit is 
 
 {: .fs-6 .fw-300 }
 
-[Get started](getting-started.html){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[Get started](quick-start.html){: .btn .btn-primary .fs-5 .mb-4 .mb-md-0 .mr-2 }
+[Connections](connections.html){: .btn .fs-5 .mb-4 .mb-md-0 }
 [Menu reference](menu.html){: .btn .fs-5 .mb-4 .mb-md-0 }
 
 ---
@@ -46,14 +47,6 @@ This has been designed and built as a hobby, not by a professional. The unit is 
 - **Updates over Wi-Fi** 
     - Firmware updates and configuration backups from a phone or laptop
 
-## Using this manual
-
-| If you want to… | Read |
-|---|---|
-| Install the dash and power it up for the first time | [Getting started](getting-started.html) |
-| Find a setting | [Menu reference](menu.html) |
-| Connect a sensor or CAN signal to a gauge | [Parameters](parameters.html) |
-| Update the firmware or back up your settings | [Wi-Fi Connect](wifi-connect.html) |
 
 {: .note }
 This manual is a work in progress. Pages marked **To be written** are still being drafted.

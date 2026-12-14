@@ -1,6 +1,6 @@
 ---
 title: Wi-Fi Connect
-#nav_order: 5
+nav_order: 5
 ---
 
 # Wi-Fi Connect: updates and backups
@@ -26,10 +26,8 @@ Leaving the Wifi Connect page turns Wi-Fi off again.
 {: .note }
 Your phone may warn that the network has no internet. Stay connected anyway.
 
-{: .warning }
-**Android + Chrome:** if the page won't load (`ERR_TOO_MANY_RETRIES`), Chrome's *Nearby devices* permission is off. Turn it on in Android's app settings for Chrome, or use a different browser such as Samsung Internet.
 
-## Updating the firmware
+## Firmware update
 
 1. Download the new firmware `.bin` file to your phone or laptop.
 2. Connect as above and open the **Firmware** tab.

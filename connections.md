@@ -36,12 +36,16 @@ nav_order: 3
 ## CAN Bus
 Connects to the ECU, PDM and other CAN devices. Run CANH and CANL as a twisted pair and keep stubs off the main bus short.
 
-- The bus needs a 120 Ω terminator at each end. The dash has one fitted; if the dash is not at an end of the bus, the extra terminator can cause errors.
+- 120 Ω terminating resistor is **not** fitted. Fit an external resistor if required.
 - Set the bit rate to match the bus under *Inputs/Outputs → CAN → Bit Rate* (default 1M).
 
 See [ECU Protocols](/protocols/ecu-protocols.html) for ECU setup.
 
 ## Digital Outputs
+
+{: .caution }
+If you are using the Digital Outputs, the two **Power Ground** wires **must** be connected to a ground point on the chassis. 
+
 Low-side digital outputs to switch a low-current device to ground. Feed the device from a fused 12v supply and wire its other side to the output pin:
 
 **+12v (fused)** → **device** → **Digital Output pin**
@@ -55,7 +59,7 @@ Max load **1A per circuit.**
 - Feed every output load from the **same switched 12v as the dash**. A load on a supply that stays live (e.g. battery) will back-power the dash through the diodes when it's switched off.
 - Outputs can switch fully on/off or run at 200 Hz PWM (On Duty, Proportional). Use on/off for relays.
 
-See how Digital Outputs can be controlled in [Inputs and outputs](/inputs-outputs.html).
+Configure via the [digital output](/menu.html#inputsoutputs--digital-outputs--output-x) menu.
 
 ## Digital Inputs
 

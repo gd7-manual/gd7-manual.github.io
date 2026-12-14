@@ -6,7 +6,7 @@ nav_order: 4.1
 # Status flags
 {: .no_toc }
 
-A **status flag** is an on/off indicator, such as Fan, Launch, Low Fuel or Turn L. Flags show in the status bar and on status widgets, and can drive warnings, digital outputs and screen dimming.
+A **status flag** is an on/off indicator, such as Fan, Launch, Low Fuel or Turn L. Flags show in the status bar and on status tiles, and can drive warnings, digital outputs and screen dimming.
 
 1. TOC
 {:toc}
@@ -17,7 +17,14 @@ A **status flag** is an on/off indicator, such as Fan, Launch, Low Fuel or Turn 
 
 The dash has **24 built-in flags** and **4 custom slots**. All of them are under *Data → Status Flags*.
 
-Built-in flags: Aircon, Anti-Lag, CAN, Dash, ECU, E-Stop, Fan, Fuel Pump, Hi Boost, IC Spray, Ign Sw, Knock, Launch, Lights, Logging, Low Fuel, Neutral, Oil Lvl, PDM, Starter, Stop Sw, Turn L, Turn R, VVL.
+Built-in flags:
+
+| Aircon   | Fan       | Launch   | PDM     |
+| Anti-Lag | Fuel Pump | Lights   | Starter |
+| CAN      | Hi Boost  | Logging  | Stop Sw |
+| Dash     | IC Spray  | Low Fuel | Turn L  |
+| ECU      | Ign Sw    | Neutral  | Turn R  |
+| E-Stop   | Knock     | Oil Lvl  | VVL     |
 
 Custom slots are named Custom 1 to 4 until set up. Each flag's page has:
 

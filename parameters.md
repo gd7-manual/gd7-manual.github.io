@@ -17,7 +17,15 @@ A **parameter** is one value the dash can show, such as RPM, oil pressure or coo
 
 The dash has **33 built-in parameters** and **8 custom slots**.
 
-Built-in parameters: Ambient Temp, Baro Press, Battery, Boost, Brake Press, Coolant Press, Cut, Diff Oil Temp, EMAP, Fuel Flow, Fuel Level, Fuel Press, Fuel Temp, Gear, Gear Oil Temp, IAT, Ign Angle, Inj Duty, Knock, Lambda, Lateral G, Long G, MAP, Oil Press, Oil Temp, RPM, Speed, Steering Angle, Target Boost, Target Lambda, TPS, Turbo Speed, Water Temp.
+Built-in parameters:
+
+| Ambient Temp  | Diff Oil Temp | Gear Oil Temp | Long G         | Target Boost  |
+| Baro Press    | EMAP          | IAT           | MAP            | Target Lambda |
+| Battery       | Fuel Flow     | Ign Angle     | Oil Press      | TPS           |
+| Boost         | Fuel Level    | Inj Duty      | Oil Temp       | Turbo Speed   |
+| Brake Press   | Fuel Press    | Knock         | RPM            | Water Temp    |
+| Coolant Press | Fuel Temp     | Lambda        | Speed          |               |
+| Cut           | Gear          | Lateral G     | Steering Angle |               |
 
 Custom slots are blank until set up. Set a name (two lines of up to 7 characters each) and choose their unit type, source, and warnings.
 

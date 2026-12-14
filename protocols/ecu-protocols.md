@@ -13,8 +13,9 @@ Choose the matching protocol under *Inputs/Outputs → CAN → ECU CAN → Proto
 
 Whatever the ECU, the CAN bit rate must match on both ends: *Inputs/Outputs → CAN → Bit Rate* on the dash.
 
-1. TOC
-{:toc}
+A list of protocols and what data is sent is in the next section.
+
+**More to be added by request!**
 
 ---
 

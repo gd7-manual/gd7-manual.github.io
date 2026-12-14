@@ -111,23 +111,15 @@ See [Parameters → Units](/parameters.html#units)
 </div>
 </div>
 
-### Data → PDM → PDM 1/2/3/4
+### Data → PDM
 <div class="img-side">
-<a href="/assets/images/menu_pdm.png" target="_blank"><img src="/assets/images/menu_pdm.png" alt="PDM Menu"></a>
+<a href="/assets/images/menu_pdms.png" target="_blank"><img src="/assets/images/menu_pdms.png" alt="PDM Menu"></a>
 <div markdown="1">
 Up to 4 PDM's can be configured.
 
-Set the base CAN ID and protocol, and number of channels.
+Configure each PDM with a unique CAN ID.
 
-Configure each channel in the channel page.
-</div>
-</div>
-
-### Data → PDM → PDM X → Channel X
-<div class="img-side">
-<a href="/assets/images/menu_pdm_channel.png" target="_blank"><img src="/assets/images/menu_pdm_channel.png" alt="PDM Channel Menu"></a>
-<div markdown="1">
-Set a label and max current for each PDM channel.
+See [PDM](/pdm.html) for more info
 </div>
 </div>
 
@@ -189,16 +181,94 @@ See [Digital Outputs](/connections.html#digital-outputs)
 
 ## Alerts
 
-To come
+### LED's
+
+<div class="img-side">
+<a href="/assets/images/menu_leds.png" target="_blank"><img src="/assets/images/menu_leds.png" alt="LED Menu"></a>
+<div markdown="1">
+
+Choose a Parameter to tie to the LCD's.
+
+See [LEDs](/leds.html)
+
+</div>
+</div>
+
+### Warnings
+
+<div class="img-side">
+<a href="/assets/images/menu_warnings.png" target="_blank"><img src="/assets/images/menu_warnings.png" alt="Warning Menu"></a>
+<div markdown="1">
+
+Set up on-screen warnings.
+
+Listed in order of priority - higher priority will appear on top of lower priority warnings.
+
+See [Warnings](/warnings.html)
+
+</div>
+</div>
+
+
 
 ## Timing
 
-To come
+<div class="img-side">
+<a href="/assets/images/menu_timing.png" target="_blank"><img src="/assets/images/menu_timing.png" alt="Timing Menu"></a>
+<div markdown="1">
+Choose activation sources for Start/Lap and Stop/Reset.
+
+Set a min lap time to avoid accidental double-press.
+
+
+</div>
+</div>
 
 ## Display
 
-To come
+### Status Bar
+
+<div class="img-side">
+<a href="/assets/images/menu_status_bar.png" target="_blank"><img src="/assets/images/menu_status_bar.png" alt="Status Bar Menu"></a>
+<div markdown="1">
+Choose number of Status bar slots
+
+Toggle showing of indicators at each end.
+
+Change the flags shown.
+</div>
+</div>
+
+### Brightness
+
+<div class="img-side">
+<a href="/assets/images/menu_brightness.png" target="_blank"><img src="/assets/images/menu_brightness.png" alt="Brightness Menu"></a>
+<div markdown="1">
+Change the brightness of the LCD.
+
+Choose the source to dim the LCD - this will also dim the LED's.
+</div>
+</div>
 
 ## System
 
-To come
+<div class="img-side">
+<a href="/assets/images/menu_system.png" target="_blank"><img src="/assets/images/menu_system.png" alt="System Menu"></a>
+<div markdown="1">
+Various System Options.
+
+View the status of the dash, save/load user presets, reset to factory defaults, swap the encoder direction, 
+connect to Wifi.
+</div>
+</div>
+
+### Wifi Connect
+
+<div class="img-side">
+<a href="/assets/images/menu_wifi.png" target="_blank"><img src="/assets/images/menu_wifi.png" alt="Wifi Menu"></a>
+<div markdown="1">
+Opens a local wifi network to upload new firmware and backup/restore settings.
+
+See [Wifi Connect](/wifi-connect.html).
+</div>
+</div>

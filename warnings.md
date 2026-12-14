@@ -5,9 +5,6 @@ nav_order: 7
 
 # Warnings
 
-{: .todo }
-This page is still being written.
-
 *Alerts → Warnings* has **4 priority slots**. Slot 1 has the highest priority. Each slot has:
 
 | Setting | Meaning |
@@ -18,4 +15,6 @@ This page is still being written.
 | **Flash** | Alternates between the colour and black |
 | **Click to Dismiss** | A short press hides the warning until its condition clears |
 
-**Post-Start Suppress** holds off warnings for a few seconds after the engine starts (default 3 s), so oil pressure doesn't alarm while it builds.
+### Example warning setup:
+![Warning setup page](/assets/images/menu_warning_example.png)
+

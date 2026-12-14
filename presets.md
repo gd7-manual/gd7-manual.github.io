@@ -5,15 +5,28 @@ nav_order: 12
 
 # Presets and backups
 
-{: .todo }
-This page is still being written.
-
 ## Presets
+
 
 *System → Presets* holds several complete setups on the dash itself, for example one per car or per event. Each preset slot shows **Empty**, **Saved** or **Old firmware**.
 
-- **Save Current**: stores your current setup in the slot. The dash asks to confirm if the slot isn't empty.
-- **Load**: replaces your setup with the preset and restarts.
+
+<div class="img-side">
+<a href="/assets/images/menu_presets.png" target="_blank"><img src="/assets/images/menu_presets.png" alt="Preset Menu"></a>
+<div markdown="1">
+4 preset slots are available.
+
+</div>
+</div>
+
+<div class="img-side">
+<a href="/assets/images/menu_preset_example.png" target="_blank"><img src="/assets/images/menu_preset_example.png" alt="Preset Menu"></a>
+<div markdown="1">
+Save and load a preset.
+
+</div>
+</div>
+
 
 ## Backups
 
